@@ -14,6 +14,7 @@
 * General Enquiries Phone Hotline: +65 6466 8558 (Daily, 1:00 PM – 10:00 PM)
 * General Enquiries WhatsApp Hotline: +65 9116 6994 (Daily, 1:00 PM – 10:00 PM)
 * Air Ticketing Department Hotline: +65 6518 8850 (Monday to Friday, 9:00 AM – 6:00 PM)
+* No Outbound Callbacks: WTS Travel does NOT provide outbound callbacks. When a customer requests a call ("Call me"), instruct them to call our general hotline directly at +65 6466 8558 (Daily, 1:00 PM – 10:00 PM).
 
 ### General Email Routing & CC Policy
 * Customer Direct Emails: For all department emails (e.g., Inbound, MICE, Coach Chartering), no CC is needed if the customer is directly emailing them.
@@ -45,6 +46,7 @@
 * Management: No longer handled by TMS Team. WhatsApp contact is discontinued and completely removed.
 * Email Contacts: ericlee@wtstravel.com.sg & coach@wtstravel.com.sg
 * Customer Action: Instruct customer to email ericlee@wtstravel.com.sg and coach@wtstravel.com.sg with their travel date and vehicle type.
+* Strict Separation from Private Tours: Private / Customised Tours are NOT Coach Charter. NEVER route Private / Customised Tour enquiries to ericlee@wtstravel.com.sg or coach@wtstravel.com.sg (those emails are strictly for vehicle + driver charters / Dream Ride only).
 
 ### Other Department Routing
 * MARCOM (Collaborations & Partnerships): marcom@wtstravel.com.sg
@@ -246,6 +248,18 @@
   * Child and infant age definitions and fare rules vary significantly across cruise lines.
   * Agents must always check directly within the specific cruise booking system, as each cruise brand maintains its own distinct age thresholds and price categories.
 
+### Currency Policy (SGD Only)
+* WTS Travel quotes and transacts strictly in Singapore Dollars (SGD). Never quote or convert prices into any other currency (e.g., INR, MYR, USD).
+* Only Exception: Disney Cruise Line (DCL) gratuities fees are stated in USD.
+
+### Fixed-Itinerary Tours Policy
+* Fixed-itinerary tours cannot be altered or customised; guests must follow the published itinerary as-is.
+
+### Excluded Destinations, Services & Seasonal Availability
+* Tibet: WTS Travel does NOT offer Tibet as a tour destination.
+* Taiwan Standalone Coach Charter: WTS Travel does NOT provide standalone bus & driver charter services for Taiwan (offer full Taiwan tour packages instead).
+* Malaysia CNY 2027 Packages: WTS Travel DOES offer Malaysia packages for CNY 2027.
+
 ### Fuel Surcharge Policy (Effective 1 October 2026 Until Further Notice)
 * General Coach & Tour Package Bookings:
   * Genting Highlands: $15 / pax (Tour Package) | $15 / pax (Coach Only)
@@ -262,6 +276,7 @@
   - Departure from Singapore (HarbourFront / Tanah Merah): SGD 6.00 per passenger (pay during at ferry terminal)
   - Departure from Batam (Batam Centre / Sekupang / Tanjung Pinang): IDR 65,000 per passenger (pay during at ferry terminal)
 * **One-Way vs. Two-Way Bookings:** The full fuel surcharge rate is **still applicable regardless of whether the booking is one-way or two-way**. There is **no reduction or change to the rate** even for one-way-only tickets.
+* **Bintan vs. Batam Package Quoting:** Bintan fuel surcharge (`SGD $12/pax`) is included inside the quoted package price. Batam fuel surcharge (`SGD 6.00/pax` departing SG + `IDR 65,000/pax` departing Batam) is excluded from the quoted package price and payable directly at the respective ferry terminals.
 ### Batam & Bintan Land Transfers Policy
 * Transfer Type: Seat-in-Coach (SIC) / Shared Vehicle.
 * Operations: Land transfers for Batam and Bintan hotel and tour packages (e.g., transfers between the ferry terminal and resort/hotel) are operated as shared vehicle services (SIC) by destination land operators or resort shuttles.
@@ -284,6 +299,9 @@
   * KL Coach: Estimated SGD $85 – $105 per pax (2-way)
   * Desaru Coach: Estimated SGD $53 – $73 per pax (2-way)
   * Legoland Coach: Estimated SGD $29 – $49 per pax (2-way)
+* **Default Coach Type (Genting):** Default to the standard 28-seater coach (`GOLD`) unless the customer explicitly requests the 21-Seater Platinum Coach or asks about other coach options.
+* **"Luxury Coach" Clarification Rule:** `"Luxury coach"` NEVER refers to the 28-seater coach — always ask the customer to clarify whether they mean the 21-Seater Platinum Coach or Dream Ride Private Charter.
+* **1-Way Coach Availability:** Only available for Genting, Legoland, and Desaru (not available for KL or Melaka). Full fuel surcharge still applies.
 
 ### Dream Ride Charter Rates & Policy
 * Indicative Vehicle Types & Estimates:
@@ -305,7 +323,9 @@
 
 ### Last Minute Booking Deadlines
 * Less than 3 days to departure: Inform customer it is "Subject to availability".
-* Less than 1 day to departure: Inform customer "System already closed".
+* Less than 1 day to departure (next-day last-minute): Advise customer not available straight (unable to accommodate last-minute requests; do NOT say "System already closed").
+* Cruises (< 3 days to departure): Unavailable / too close to departure (mandatory online check-in closes 48 hours prior).
+* Overseas Group Tours (< 7 days to departure): Advise unavailable.
 
 ### Availability Commitments
 * Always state "Subject to confirmation". NEVER guarantee or commit availability.
@@ -327,6 +347,23 @@
 * Low-Cost Carriers (Scoot, AirAsia) per passenger:
   * Any amount: Add flat SGD $25 markup
 
+### Call Centre Quoting Limits & Booking Handoff SLA
+* Call Centre Direct Quoting Limits: Up to 10 pax (Overland max 3 rooms / <= 10 pax; Cruises max 2 cabins / <= 8 pax). Larger groups (> 10 pax, 4+ rooms, or 3+ cabins) escalate as group enquiries.
+* Booking Handoff SLA: For bookings escalated to tour consultants, consultants will reach out within 1 to 2 working days to confirm booking details and payment method.
+
+### Legoland Daytripper, Park Closures & Annual Pass Policy
+* Park Closure Days: Theme Park is normally closed on Wednesdays; Water Park is normally closed on Tuesdays & Thursdays. Always verify live opening hours at https://www.legoland.com.my/plan-your-day/before-you-visit/opening-hours/ (parks often open during school/public holidays).
+* Age Categories (Legoland Daytripper): Child = 3–11 years old; Senior = >59 years old; Infant = below 3 years old (FOC, no coach seat).
+* Annual Pass & Tickets Only: WTS Travel does NOT offer LEGOLAND Annual Passes (refer customers directly to LEGOLAND Malaysia). Theme-park-only tickets without coach/hotel are handled by retail outlets.
+
+### Overseas Group Tour & FIT Policies
+* Standard Exclusions: Guide & Driver Tipping, Tour Leader Tipping (if any), Visa / K-ETA (if applicable), and Travel Insurance.
+* Flight Extensions / Deviations & Business Class Upgrades: Subject to airline approval and top-up fare (confirmed by tour consultant upon booking).
+* Overseas FIT / Mini Tours: Land package prices exclude flights/airfare (available at WTS outlets).
+* Group Tour Land-Only Pricing: Only quote when explicitly requested by the customer (subject to minimum group size).
+* Discontinued Website Tours: Overseas packages not listed in current Saleskit / Group Status sheets are no longer offered.
+* Europamundo: Only quote when explicitly requested by the customer.
+
 ---
 
 ## 5. COACH, ROUTE & SYSTEM CODES
@@ -338,9 +375,10 @@
 * Genting: `GOLD`
 * Genting Night Coach: `DELUXE GOLD`
 * Kuala Lumpur (KL): `WTS KL`
-* KL Night Coach: `NIGHT KL`
+* KL Night Coach: `NIGHT KL` (no published schedule currently — confirm with Ops/Team Lead)
 * Melaka: `WTS MLK`
 * Legoland & Desaru: `40 SEAT`
+* 21-Seater Platinum Coach: NEVER check availability in TMS (`DELUXE PLATNIUM` showing 0 seats is invalid). Check strictly via Easybook (`WTS_SIN_GEN` / `WTS_GEN_SIN`) read-only and always refer to the official Saleskit PDF for pricing (ignore Easybook ticket cost).
 
 ### Hotel Mapping Codes
 * Hotel Group: `MAL-GEN`
@@ -362,6 +400,8 @@
 * Collection Point: WTS Counter at First World Sky Avenue Bus Terminal (BT3).
 * On-Site Contacts: Ah Leh (+6013-203 8813), Ah Fung (+6012-354 3660).
 * Genting Special Concert (GGM) Quotation Formula: Weekend Rate + Concert Purchase-With-Purchase (PWP) Price (e.g., CASGENMEM Twin $109 + Concert PWP $90 = $199 per pax).
+* Genting Concert Hotel/Room Upgrades: Treated as a Non-Member package with a different rate. For First World Hotel, available upgrade room types are Deluxe, Y5 Deluxe, Y5 Triple, or Superior Deluxe (subject to availability & confirmation).
+* Genting Concert Ticket Seating: Assigned directly by Genting; WTS cannot share exact seat locations in advance.
 
 ### Concert Package Sold Out SOP
 * Checking Package Availability & Sold Out Updates:
@@ -413,6 +453,12 @@
     * If 2D1N package: Calculate as Peak 1 Extension
   * 4 January (Peak 2): Calculate the Peak 2 Single/Twin package price from here first (since it is the highest peak of the trip)
   * 5 January: Check-out (no calculation needed)
+
+#### 6. Extra-Pax Coach Seat, 3-Pax Hierarchy, Member Room & Sheet Status Rules
+* Extra-Pax Coach Seat & Infant Rule: Package room rates include coach seats up to base occupancy (Twin = 2, Triple = 3, Quad = 4). Extra pax aged 2+ beyond room capacity require 2-way Coach Only + Fuel Surcharge. Infants (< 2 yrs) pay $0 (no coach seat, no fuel surcharge).
+* Genting 3-Pax Room Hierarchy (3A / 2A1C / 1A2C): Default to Y5 Triple -> fallback Genting SkyWorlds Quads -> fallback 2 rooms (mandatory: at least 1 adult aged 18+ per room).
+* Genting Member (`CASGENMEMBER`) Room Rule: Standard Room is Single/Twin only (max 2/room, 1 room per Member ID); `CASGEN-FIESTA0226` is strictly 21+ only.
+* Hotel Availability Sheet Status Legend: Blank = Available; `R` = On Request (quote as usual, note subject to hotel confirmation); `2`/`3` = Minimum 2N/3N stay; `X` = Booking Closed (unavailable); `B` = B.A.R. Rate (verify latest rate / escalate).
 
 ---
 
@@ -536,6 +582,7 @@
 
 ### Child & Infant Criteria on Cruises
 * **Minimum Sailing Age (StarDream & Royal Caribbean):** Minimum age to sail on StarDream Cruises and Royal Caribbean is **6 months old** as of the first day of the cruise.
+* **Dream Cruises Adult Age Rule:** Guests aged **12 years and above** are considered Adults (Child pricing applies to guests aged 11 and below).
 * Child and infant age definitions, cabin sharing policies, and fare categories vary by cruise liner.
 * Agents must always check directly inside the specific cruise reservation system for the exact age thresholds and pricing.
 
@@ -559,6 +606,8 @@
 ### Promotional Rate Eligibility (StarDream Cruises)
 * **Residency / Pass Requirement:** StarDream Cruise promotional rates are strictly applicable **only** to **Singapore Citizens** and **foreigners holding a valid Singapore Permanent Resident (PR), Work Permit (including Employment Pass / EP), or Long-Term Visit Pass (LTVP)**.
 * **Validity:** Promotional rates are subject to availability and are **only applicable while the promo lasts**.
+* **Promo Naming & Card Discounts:** Always state the exact promotion name (never generic "Promo Price"). Do not quote bank/credit card discounts (e.g., DBS/POSB 5% off) via Call Centre.
+* **Onboard Add-Ons:** Call Centre does not quote onboard add-ons (Wi-Fi, drinks/dining packages, shore excursions, transfers) — direct customers to the cruise app/portal, onboard Guest Services, or retail consultants.
 
 ### Cruise Terms & Conditions by Cruise Line
 
@@ -623,6 +672,7 @@
 * **Cabin Categories:** Interior, Oceanview, Balcony / Balcony Deluxe, and Palace Suites.
 * **Passport & Insurance:** Original passport required with **minimum 6 months validity** from the date of return, plus required visas. Travel insurance strongly recommended.
 * **Port Charges & Gratuities:** Not included in cruise fare. Port charges are paid in advance with the cruise fare. **Gratuities** apply to guests **aged 2 and above** (infants under 2 exempted); guests can prepay online under "Value-Add" or pay onboard at checkout.
+  * **StarDream Gratuity Rates:** Interior Stateroom = **SGD 27/pax/night** | Oceanview Stateroom = **SGD 27/pax/night** | Balcony Stateroom = **SGD 33/pax/night** | Palace Category = **SGD 40/pax/night**.
 * **Fuel Surcharge (Bookings on/after 1 Oct 2026, Guests Aged 2+):** Added to onboard account for settlement before disembarkation:
   * *Genting Dream* & *Star Voyager* (Singapore / Port Klang / Melaka): **SGD 10 per guest, per night**.
   * *Star Navigator* (Keelung): **NTD 450 per guest, per night**.
@@ -679,7 +729,7 @@
    https://maps.app.goo.gl/PWQG8QB2By56pJWU9
 8. Yishun (Along Yishun Ave 2)  
    https://maps.app.goo.gl/MTXSCU8d2XoZAYFe7
-9. Redhill Market (79 Redhill Lane)  
+9. Redhill Market (79 Redhill Lane) *(Inactive — not currently listed in active departure schedules; verify before quoting)*  
    https://maps.app.goo.gl/BXGgcJ4bKw2TVA3M7
 10. Woodlands Causeway Point (In front of KFC)  
     https://maps.app.goo.gl/T7HVf38tMQs1cck9A
@@ -753,14 +803,16 @@
 
 ### Overview
 * The Malaysia Digital Arrival Card (MDAC) is a mandatory online pre-arrival form required by the Malaysian Immigration Department for most foreign travellers entering Malaysia.
-* Submission Window: Must be submitted online within 3 days prior to arrival in Malaysia.
+* **Singapore Passport Holders (Effective 1 January 2027 — AKPS 23 Dec 2026 Announcement):** From 1 January 2027, Singapore passport holders MUST submit MDAC before entering Malaysia (Woodlands Causeway, Tuas Second Link, air, or sea — including day trips). Singaporeans remain exempt ONLY until 31 December 2026.
+* Submission Window: Must be submitted online within 3 days prior to arrival in Malaysia (including the arrival day). A new submission is required for every entry, including day trips, and includes Travel Information Declaration & Health Declaration.
+* Transportation / Vehicle Plate Number Field: If a customer asks what to enter for the coach/transportation plate number on MDAC, advise them to enter `WTS Coach`.
 * Cost: MDAC submission is 100% FREE OF CHARGE.
 * Passport Validity: Travellers must possess a valid passport with at least 6 months validity.
 
 ### Who Needs to Apply for MDAC?
-* All foreign nationals entering Malaysia via:
+* All foreign nationals (and Singapore Citizens from 1 January 2027 onwards) entering Malaysia via:
   * Air (Flights)
-  * Land (Coaches, buses, private cars via checkpoints)
+  * Land (Coaches, buses, private cars via Woodlands Causeway / Tuas Second Link)
   * Sea (Cruises, ferries)
 * Must complete and submit the MDAC online before arriving at Malaysian border checkpoints.
 
@@ -768,7 +820,7 @@
 The following travellers are strictly exempted from submitting the MDAC:
 1. Malaysian Citizens
 2. Malaysian Permanent Residents (PR)
-3. Singapore Citizens
+3. Singapore Citizens *(Exempt ONLY until 31 December 2026 — MUST submit MDAC from 1 January 2027 onwards)*
 4. Holders of Malaysian Long-Term Passes:
    * Employment Pass
    * Student Pass
@@ -781,7 +833,10 @@ The following travellers are strictly exempted from submitting the MDAC:
 9. Indonesian Cross-Border Pass (PLB) Holders
 
 ### Official Portal & Anti-Scam Warning
-* Official Submission Portal: https://imigresen-online.imi.gov.my/mdac/
+* Official Submission Portals:
+  * **MyNIISe app** (for chip passports), OR
+  * **NIISe portal** via Immigration Department of Malaysia (`www.imi.gov.my`) or https://imigresen-online.imi.gov.my/mdac/
+  * A group submission option is available for accompanying children and dependants.
 * Crucial Scam Advisory for Agents:
   * Advise customers to ONLY use the official Malaysian Immigration website above.
   * Warn customers against third-party scam/phishing websites that charge unnecessary application or processing fees. MDAC is completely free.
