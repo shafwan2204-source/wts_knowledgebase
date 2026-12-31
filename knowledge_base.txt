@@ -99,6 +99,16 @@
 * OLB / B2C: olb@wtstravel.com.sg
 * Note: Each outlet abbreviation / code (e.g., BTQ, BTK, BTB, BTD, BTO, BTF, BTM, BTR/WM, BTP, OLB) doubles as its respective TBF code to trace booking origins.
 
+### Outlet Staff Deployment (Outlet Location Reference Only)
+* Lot One Shopping Mall (CCK / BTB): Wong Tze Hau, Jennifer Low, Koh Eng Tiong, Yoong Soo Yee / Jeslina, Syakirah
+* Causeway Point (CWP / BTD): Evan Soo, Janice See, Lance Leong / Hai Je, Yuno Teo, Loke Li Ting
+* Our Tampines Hub (OTH / BTM): Tay Huey Mean, Lim Wan Ying, Alan Chou, Gin Foo
+* Jurong Point (JP / BTF): Alvin Teo / Cecilia Fung, Adrian Kerk, Ru Yun
+* Downtown East (DTE / BTO): Henry Land, Jap Ai Li, Phyllis Tan
+* Suntec City Mall (SC / BTQ): Agnes Lok, Wee Siong, Jeremy Lim, Lawrence Law / James Chin
+* Ang Mo Kio Hub (AMK / AHB / BTK): James Chin, Samantha Wun, Jonny Sin / Tiara Neo, Sasha Chong
+* The Woodleigh Mall (TWM / BTR & WM): Sherly Choong, Tan Lay Peng, Chew Xin Yu
+
 ---
 
 ## 3. ESCALATION PROTOCOLS & EMERGENCIES
