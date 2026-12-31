@@ -273,8 +273,8 @@
   * Group Tour / Charter (2 Days and above): $20 / pax
 * Bintan: SGD $12 per passenger
 * Batam Fuel Surcharge:
-  - Departure from Singapore (HarbourFront / Tanah Merah): SGD 6.00 per passenger (pay during at ferry terminal)
-  - Departure from Batam (Batam Centre / Sekupang / Tanjung Pinang): IDR 65,000 per passenger (pay during at ferry terminal)
+  - Departure from Singapore (HarbourFront / Tanah Merah): SGD 6.00 per passenger (pay at ferry terminal)
+  - Departure from Batam (Batam Centre / Sekupang / Tanjung Pinang): IDR 65,000 per passenger (pay at ferry terminal)
 * **One-Way vs. Two-Way Bookings:** The full fuel surcharge rate is **still applicable regardless of whether the booking is one-way or two-way**. There is **no reduction or change to the rate** even for one-way-only tickets.
 * **Bintan vs. Batam Package Quoting:** Bintan fuel surcharge (`SGD $12/pax`) is included inside the quoted package price. Batam fuel surcharge (`SGD 6.00/pax` departing SG + `IDR 65,000/pax` departing Batam) is excluded from the quoted package price and payable directly at the respective ferry terminals.
 ### Batam & Bintan Land Transfers Policy
@@ -315,7 +315,7 @@
 * Unless specifically priced as an optional tour add-on, watersports are usually purchased directly from the hotel water sports centre.
 
 ### Sales Kit & Document Sharing Rules
-* Oversea Tour: DO NOT share sales kit. Provide itinerary only.
+* Overseas Tour: DO NOT share sales kit. Provide itinerary only.
 * Overland Tour: Allowed to share farelist and itinerary.
 * Bus Tickets: DO NOT share bus farelist.
 * Cruises: Allowed to share farelist and itinerary.
@@ -347,8 +347,7 @@
 * Low-Cost Carriers (Scoot, AirAsia) per passenger:
   * Any amount: Add flat SGD $25 markup
 
-### Call Centre Quoting Limits & Booking Handoff SLA
-* Call Centre Direct Quoting Limits: Up to 10 pax (Overland max 3 rooms / <= 10 pax; Cruises max 2 cabins / <= 8 pax). Larger groups (> 10 pax, 4+ rooms, or 3+ cabins) escalate as group enquiries.
+### Booking Handoff SLA
 * Booking Handoff SLA: For bookings escalated to tour consultants, consultants will reach out within 1 to 2 working days to confirm booking details and payment method.
 
 ### Legoland Daytripper, Park Closures & Annual Pass Policy
@@ -592,7 +591,7 @@
 * Web Portal: https://booking.stardreamcruises.com/webcheckin/
 
 ### Cruise Routing Details
-* Disney Cruise Adventure: Cruise to nowhere (operates exclusively in South China Sea).
+* Disney Adventure: Cruise to nowhere (operates exclusively in South China Sea).
 
 ### Foreign Passport & Visa Requirements on Cruises
 * Myanmar Passport (Domestic Helpers / Foreign Passports):
@@ -606,7 +605,7 @@
 ### Promotional Rate Eligibility (StarDream Cruises)
 * **Residency / Pass Requirement:** StarDream Cruise promotional rates are strictly applicable **only** to **Singapore Citizens** and **foreigners holding a valid Singapore Permanent Resident (PR), Work Permit (including Employment Pass / EP), or Long-Term Visit Pass (LTVP)**.
 * **Validity:** Promotional rates are subject to availability and are **only applicable while the promo lasts**.
-* **Promo Naming & Card Discounts:** Always state the exact promotion name (never generic "Promo Price"). Do not quote bank/credit card discounts (e.g., DBS/POSB 5% off) via Call Centre.
+* **Promo Naming:** Always state the exact promotion name (never generic "Promo Price").
 * **Onboard Add-Ons:** Call Centre does not quote onboard add-ons (Wi-Fi, drinks/dining packages, shore excursions, transfers) — direct customers to the cruise app/portal, onboard Guest Services, or retail consultants.
 
 ### Cruise Terms & Conditions by Cruise Line
